@@ -132,7 +132,11 @@ export default function FormBuilder() {
         <Button
           variant="outlined"
           onClick={() => setShowPreview(false)}
-          sx={{ mb: 3 }}
+          sx={{
+            mb: 3,
+            background: "linear-gradient(to right, #E0F7FA, #FFFDE7)",
+            textTransform: "none",
+          }}
         >
           Back to Editor
         </Button>
@@ -147,7 +151,11 @@ export default function FormBuilder() {
         <Button
           variant="outlined"
           onClick={() => setShowAllForms(false)}
-          sx={{ mb: 3 }}
+          sx={{
+            mb: 3,
+            background: "linear-gradient(to right, #E0F7FA, #FFFDE7)",
+            textTransform: "none",
+          }}
         >
           Back to Editor
         </Button>
@@ -167,6 +175,7 @@ export default function FormBuilder() {
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
+          background: "linear-gradient(to right, #E0F7FA, #FFFDE7)",
         }}
       >
         <TextField
@@ -187,6 +196,10 @@ export default function FormBuilder() {
             size="small"
             startIcon={<EyeIcon />}
             onClick={() => setShowAllForms(true)}
+            sx={{
+              textTransform: "none",
+              background: "linear-gradient(to right, #E0F7FA, #FFFDE7)",
+            }}
           >
             View All Forms
           </Button>
@@ -195,10 +208,19 @@ export default function FormBuilder() {
             size="small"
             startIcon={<EyeIcon />}
             onClick={() => setShowPreview(true)}
+            sx={{
+              textTransform: "none",
+              background: "linear-gradient(to right, #E0F7FA, #FFFDE7)",
+            }}
           >
             Preview
           </Button>
-          <Button size="small" startIcon={<SaveIcon />} onClick={saveForm}>
+          <Button
+            size="small"
+            startIcon={<SaveIcon />}
+            sx={{ textTransform: "none" }}
+            onClick={saveForm}
+          >
             Save Form
           </Button>
         </Box>
@@ -213,13 +235,18 @@ export default function FormBuilder() {
             height: "calc(100vh - 64px)",
             overflowY: "auto",
             p: 2,
+            background: "linear-gradient(to right, #E0F7FA, #FFFDE7)",
           }}
         >
           <Typography variant="h6" gutterBottom>
             Add Questions
           </Typography>
 
-          <Card sx={{ mb: 3 }}>
+          <Card
+            sx={{
+              mb: 3,
+            }}
+          >
             <CardHeader
               avatar={<ImageIcon color="primary" />}
               title={<Typography variant="subtitle1">Header Image</Typography>}
@@ -235,6 +262,7 @@ export default function FormBuilder() {
                   textAlign: "center",
                   cursor: "pointer",
                   bgcolor: isDragActive ? "action.hover" : "transparent",
+                  background: "linear-gradient(to right, #E0F7FA, #FFFDE7)",
                 }}
               >
                 <input {...getInputProps()} />
@@ -342,6 +370,7 @@ export default function FormBuilder() {
                 justifyContent: "center",
                 textAlign: "center",
                 gap: 2,
+                background: "#E9ECF1",
               }}
             >
               <Box
@@ -354,6 +383,7 @@ export default function FormBuilder() {
                   alignItems: "center",
                   justifyContent: "center",
                   mb: 2,
+                  background: "#0f9db6ff",
                 }}
               >
                 <AddIcon sx={{ color: "#fff", fontSize: 32 }} />
@@ -364,14 +394,32 @@ export default function FormBuilder() {
                 form.
               </Typography>
               <Box sx={{ display: "flex", gap: 1 }}>
-                <Button onClick={() => addQuestion("categorize")}>
+                <Button
+                  variant="outlined"
+                  sx={{
+                    background: "linear-gradient(to right, #E0F7FA, #FFFDE7)",
+                    textTransform: "none",
+                  }}
+                  onClick={() => addQuestion("categorize")}
+                >
                   Add Categorize
                 </Button>
-                <Button variant="outlined" onClick={() => addQuestion("cloze")}>
+                <Button
+                  variant="outlined"
+                  sx={{
+                    background: "linear-gradient(to right, #E0F7FA, #FFFDE7)",
+                    textTransform: "none",
+                  }}
+                  onClick={() => addQuestion("cloze")}
+                >
                   Add Cloze
                 </Button>
                 <Button
                   variant="outlined"
+                  sx={{
+                    background: "linear-gradient(to right, #E0F7FA, #FFFDE7)",
+                    textTransform: "none",
+                  }}
                   onClick={() => addQuestion("comprehension")}
                 >
                   Add Comprehension

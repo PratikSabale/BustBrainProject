@@ -179,7 +179,13 @@ function CategorizePreview({ options, response, onResponseChange }) {
   );
 
   return (
-    <Box sx={{ display: "flex", flexDirection: "column", gap: 3 }}>
+    <Box
+      sx={{
+        display: "flex",
+        flexDirection: "column",
+        gap: 3,
+      }}
+    >
       <Box>
         <Typography variant="subtitle1" gutterBottom>
           Items to Categorize
